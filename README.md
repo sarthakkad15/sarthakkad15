@@ -1,7 +1,7 @@
 # Hi, I'm Sarthak Kad 👋
 
 🎓 B.Tech Computer Science Engineering @ Thapar University
-📊 CGPA: 9.44/10
+📊 CGPA: 9.43/10
 
 ## Technical Skills
 - C++
